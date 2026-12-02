@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "create-api": "claudia create --region us-west-2  --api-module api --name auth-api-demo  --profile auth-api-demo",
-    "update-api": "claudia update --region us-west-2  --profile auth-api-demo",
+    "update-api": "claudia update --region us-west-2  --profile auth-api-demo --runtime nodejs24.x",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "",
